@@ -1,0 +1,2 @@
+# Name Change Process in India: A Step-by-Step Guide
+This comprehensive guide outlines the entire [name change process in india](https://advocateadvice.in/name-change/), from submitting the necessary documents to obtaining a new gazette notification. It covers all the legal requirements and procedures involved, along with important tips and considerations.
