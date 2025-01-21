@@ -1,0 +1,3 @@
+## Gazette Notification for Name Change in Aadhaar Card 
+
+Name change in Aadhaar can be initiated by submitting a **[gazette notification for name change in Aadhaar card](https://advocateadvice.in/gazette-notification-for-name-change-in-aadhar-card/)**. This document serves as official proof of your legal name change. To proceed, obtain a copy of the Gazette Notification from the concerned authorities. Subsequently, visit an Aadhaar Enrolment/Update Centre. Submit the Gazette Notification along with supporting documents (original and photocopies) such as proof of address and proof of identity. The enrolment/update executive will verify the documents and initiate the name change process. Upon successful verification, your Aadhaar details will be updated accordingly.
