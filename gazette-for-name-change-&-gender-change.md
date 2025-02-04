@@ -1,0 +1,3 @@
+## Why is Gazette Notification Important for Name/Gender Change?
+
+A [gazette notification](https://advocateadvice.in/name-change/) serves as official public notice of your name or gender change.  It's a vital document required by various organizations, including banks, educational institutions, and government agencies, to update their records.  Without it, you may face difficulties in accessing services or claiming benefits.
