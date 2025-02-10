@@ -1,0 +1,2 @@
+## Gazette Notification for Name Change: A Comprehensive Guide
+Changing your name legally involves a crucial step: publishing a **[gazette notification for name change ](https://advocateadvice.in/web-stories/gazette-for-name-change-change-my-name/)**. This official announcement in the government gazette serves as proof of your name change and is often required for various legal and administrative purposes.
