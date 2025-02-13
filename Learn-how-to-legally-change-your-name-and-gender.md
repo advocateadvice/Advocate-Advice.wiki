@@ -1,0 +1,2 @@
+## Change your name and gender
+Whenever a person needs to****[change name or gender in documents](https://advocateadvice.wordpress.com/2025/02/12/how-to-legally-change-name-gender/)**** or identity proof ID, then this change should be done legally otherwise he has to face a lot of problems in making the change. Most of the people are not aware of the process. Due to which they face difficulties in making these changes. However, the reason for change is different for every person. 
