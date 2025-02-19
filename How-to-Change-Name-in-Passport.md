@@ -1,0 +1,3 @@
+## How to Change Name in Passport
+
+Most of the people face problems because of the wrong name. Many people get different names in their documents due to which their passport is not made. To make a passport, there should be the same name in all the documents. Only after this passport is made and if you want to **[change name in passport ](https://advocateadvice12.blogspot.com/2025/02/how-to-change-name-in-passport.html)**, then for that you will have to make the same name in other documents also. 
