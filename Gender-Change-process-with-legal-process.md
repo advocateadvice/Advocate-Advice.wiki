@@ -1,0 +1,3 @@
+## Understanding Gender Change process with legal process 
+
+The **[gender change process](https://advocateadvice.in/gender-change-process-in-Uttar%20Pradesh/)** in India involves legal steps, notably the gazette notification. This process is crucial for legally recognizing a person's changed gender identity. Typically, it includes steps such as obtaining necessary medical documentation, and then following the procedures to have the change published in the Gazette of India. This gazette notification serves as official proof of the individual's legal gender change, which is then used to update other official documents. 
