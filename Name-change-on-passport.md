@@ -1,0 +1,3 @@
+## How do I change my name on my passport?
+
+**[Name Change on Passport ](https://advocateadvice12.blogspot.com/2025/02/how-do-i-change-my-name-on-my-passport.html)** is a legal process, and a Gazette Notification plays a crucial role. This blog outlines the steps involved in legally changing your name on your passport, including the necessary documents and the importance of the Gazette Notification.
