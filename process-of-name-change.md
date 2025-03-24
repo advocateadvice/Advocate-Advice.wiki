@@ -1,0 +1,3 @@
+## What is the name change procedure in India?
+
+The **[process of change name ](https://qr.ae/p2OXPj)** may seem daunting, but breaking it down into manageable steps makes the journey simpler. Whether you are changing your name due to marriage, divorce or personal preference, it is important to understand the legal and administrative requirements. The process requires a gazette notification. This is an official and legal document.
