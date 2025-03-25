@@ -1,0 +1,3 @@
+## How to get gazette notification for name change?
+
+Obtaining a **[gazette notification for name change ](https://advocateadvice.in/gazette-for-name-change/)** in India typically involves a multi-step process. First, you'll need to create a name change affidavit, which must be notarized. Next, you'll publish a public notice of your name change in local newspapers. Finally, you'll submit an application along with the required documents, including the affidavit and newspaper clippings, to the Department of Publication. Once processed, your name change will be published in the Gazette of India, providing official legal recognition of your new name. 
