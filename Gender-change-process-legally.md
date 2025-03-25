@@ -1,0 +1,2 @@
+## Guidance for Gender Change Process in India
+The **[gender change process ](https://gazettenamechange.wordpress.com/2025/03/07/guidance-for-gender-change-process-in-india/)** is a complex process and involves many aspects. Usually, it is done by people who want to change their gender identity at the time of their birth in the future. For which many steps are involved. Such as social, legal and medical processes. Two of these processes are main. Legal and medical process
