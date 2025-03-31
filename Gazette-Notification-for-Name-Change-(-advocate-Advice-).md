@@ -1,0 +1,2 @@
+## Gazette Notification for Name Change
+Discover the step-by-step procedure for obtaining a [gazette notification for name change ](https://gazettenamechange.wordpress.com/2024/11/25/gazette-notification-for-name-change/). Get answers to common questions and ensure your process is legally sound.
