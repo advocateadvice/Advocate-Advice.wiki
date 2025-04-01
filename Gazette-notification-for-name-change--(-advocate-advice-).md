@@ -1,0 +1,3 @@
+## Official Gazette Notification for Legal Name Change Process
+
+A **[gazette notification for name change ](https://advocateadvice.in/gazette-for-name-change/)** is an official announcement published in a government gazette to legally recognize and record a person's new name. The process usually involves submitting legal documents such as an affidavit along with an application and fee. It is necessary for transparency and to update official records such as passports or licenses.contact "advocate advice" who have been helping people make changes to the gazette for a long time.
