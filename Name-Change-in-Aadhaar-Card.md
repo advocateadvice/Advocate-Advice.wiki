@@ -1,0 +1,2 @@
+## How to Change Name in Aadhar Card Online?
+Looking to update the name on your Aadhaar Card? Our guide provides essential information on the process for[name change in aadhar card ](https://advocateadvice.in/category/name-change-in-aadhar-card/), including required documents and steps to follow for a seamless update.
