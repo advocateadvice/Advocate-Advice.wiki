@@ -1,0 +1,3 @@
+## What is the legal process of name change in India?
+
+To change the name in India, you have to **[change your name ](https://www.aajjo.com/blog/what-is-the-legal-process-of-name-change-in-india)** through gazette notification. Because this is a legal way to change the name in India. To change the name through gazette notification, you have to follow some legal rules and complete some steps. Once your name is changed through gazette notification, your new name will be valid everywhere. From government offices to other institutions, it will be valid everywhere, no one can deny it.
