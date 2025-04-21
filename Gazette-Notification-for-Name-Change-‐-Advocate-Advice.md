@@ -1,2 +1,4 @@
-## Process of Gazette for Name Change & Official Notification
-Looking to legally change your name? This easy-to-follow guide explains the gazette name change process. We'll clarify what a gazette notification is and why it's a key step in your name change. Understand how the gazette notification for name change impacts important documents like your Aadhar card. Learn if you can get the [gazette notification for name change](https://advocateadvice.in/how-to-change-name-in-pan-card/) online and the purpose of the gazette for name change. We'll also touch upon when seeking advocate advice could be beneficial for your aadhar card name change.
+## What Is A Gazette Notification ?
+
+A **[gazette notification](https://www.aajjo.com/blog/what-is-a-gazette-notification-)** is an official government publication that serves as public notice for laws, regulations, government changes and other important information, ensuring transparency and legal validity of official actions. The name change is published in the gazette, which serves as legal proof of the name change.
+
