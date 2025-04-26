@@ -1,0 +1,3 @@
+## Gazette Notification For Name Change Online
+
+Want to change your name legally? A gazette notification is the official way to do it in India. This important document, published by the government, proves your new identity. It's needed for many things like passports, IDs, and school papers. Getting a "[name change gazette notification](https://advocateadvice.in/category/gazette-for-name-change/)" might seem hard, but we can help. We'll guide you through the steps to make the process smooth and stress-free. Get your official name change done right!
