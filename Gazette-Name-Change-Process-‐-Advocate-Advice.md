@@ -1,0 +1,3 @@
+## Gazette Name Change: Get Your Name Officially Changed
+
+If you want your new name to be official, you need a Gazette Name Change. This description tells you how to do it easily. We will guide you on what documents are needed and the right way to apply. Don't make mistakes; follow our simple instructions for a successful [Gazette Name Change](https://advocateadvice.in/gazette-name-change-in-process-west-bengal/). Make it official now.
