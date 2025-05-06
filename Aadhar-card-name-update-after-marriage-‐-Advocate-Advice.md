@@ -1,0 +1,3 @@
+## Aadhar Card Name Update After Marriage: Your Step-by-Step Guide
+
+Navigating the process of updating your name on your Aadhar card after marriage can seem daunting. This guide simplifies the steps involved in the Aadhar card name update after marriage, ensuring a smooth and hassle-free experience. Learn about the necessary documents, online and offline procedures, and the crucial role of the Gazette Notification in legally changing your name. Understand when and how to obtain a Gazette Notification for your [Aadhar card name update after marriage](https://advocateadvice.in/tag/aadhar-card-name-update-after-marriage/) to ensure your records are accurate and up-to-date.
