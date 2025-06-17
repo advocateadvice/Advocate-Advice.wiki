@@ -1,0 +1,3 @@
+## Obtaining a Gazette Notification for Name Change
+
+To officially change your name in India, a **[gazette notification for name change ](https://advocateadvice.in/gazette-for-name-change/)** is mandatory. This process involves submitting an affidavit, newspaper advertisements, and an application to the Department of Publication. The Gazette of India then publishes the change, providing legal proof of your new identity. This notification is crucial for updating all official documents like passports, Aadhaar, and bank records.
