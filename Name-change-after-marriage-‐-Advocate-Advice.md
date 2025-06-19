@@ -1,0 +1,3 @@
+## Changing Your Name After Marriage
+
+Change name after marriage is a common practice, typically involving a "**[name change after marriage](https://advocateadvice.in/category/name-change-after-marriage/)**" process. This often requires updating official documents like passports and driver's licenses. For a legal and widely recognized change, especially in India, a gazette notification is crucial. This published notice serves as official proof of the name alteration, making it legally binding and acceptable for all future documentation.
