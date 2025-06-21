@@ -1,0 +1,2 @@
+## How to Change Your Name on Your Passport: A Complete Guide
+Navigating a name change in your Indian passport? This comprehensive guide explains the entire process, including the crucial role of the Gazette of India notification, required documents, and step-by-step application procedures for a smooth **[name change in passport](https://advocateadvice.in/after-marriage-passport-name-change/)**
