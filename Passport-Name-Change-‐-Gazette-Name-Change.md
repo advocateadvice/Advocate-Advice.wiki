@@ -1,2 +1,3 @@
-## How to Change Your Name on Your Passport: A Complete Guide
-Navigating a name change in your Indian passport? This comprehensive guide explains the entire process, including the crucial role of the Gazette of India notification, required documents, and step-by-step application procedures for a smooth **[name change in passport](https://advocateadvice.in/after-marriage-passport-name-change/)**
+## Name Change: Gazette Notification for Passport Updates
+
+Planning to **[update your name on your passport](https://advocateadvice.in/how-to-change-name-on-passport/)**? A gazette notification is a mandatory step for official name changes. We facilitate the process of publishing your name change in the Central or State Gazette, making it legally valid for passport applications and other official documents. Ensure a smooth and hassle-free update with our expert assistance. Contact us today for details on required documents and the complete procedure. Expedite your passport name change with a legally recognized gazette publication. Get in touch for reliable and timely service.
