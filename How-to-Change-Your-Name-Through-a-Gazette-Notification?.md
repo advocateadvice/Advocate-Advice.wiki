@@ -1,0 +1,3 @@
+## Gazette notification for name change 
+
+The [gazette notification for name change ](https://advocateadvice.in/gazette-name-change-process-in-gujarat/) is a crucial step in officially altering your name. This formal declaration, published by the government, serves as legal proof of your new identity. The name change process typically involves several stages, including the submission of an affidavit, placing a newspaper advertisement, and finally, getting the name change published in the official government gazette. While traditionally a manual process, many aspects of a gazette name change can now be handled online. An online name change can help streamline the application, making it more accessible and efficient for those seeking to legally change their name.
