@@ -1,0 +1,3 @@
+## What is Gazette Notification? A Comprehensive Guide
+
+For individuals, the most common reason to interact with the Gazette is to officially register a [gazette name change](https://gazettenamechange.wordpress.com/2025/09/22/what-is-gazette-notification-a-comprehensive-guide/). Whether it’s a change of name after marriage, for numerological reasons, or simply due to personal preference, the gazette provides a permanent and legally recognized record of the change. This official document is the cornerstone for updating all other personal and government-issued documents, such as passports, PAN cards, and voter IDs. Without a Gazette notification, a name change is not considered legally valid in most official capacities.
