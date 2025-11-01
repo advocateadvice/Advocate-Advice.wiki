@@ -1,0 +1,3 @@
+## Official Gazette Notification for Name Change in India | Process & Documents
+
+Learn the complete legal process for [Gazette Notification for Name Change ](https://advocateadvice.in/gazette-notification-for-name-change/)in India. Find out how to change surname and address in voter id card after marriage online, the documents required for name change in aadhar card, and name change ke liye gazette kaise banaye. Get the gazette form for name change in aadhar card details and understand the full gazette name change procedure. 
