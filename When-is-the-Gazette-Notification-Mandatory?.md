@@ -1,0 +1,3 @@
+## When is the Gazette Notification Mandatory?
+
+The [Gazette Notification for Name Change](https://gazettenamechange.wordpress.com/2025/11/01/gazette-for-name-change-in-aadhaar-card/v) is the definitive legal proof that makes your new identity official. While the whole Name Change Process in India might seem long, getting the official Gazette Name Change is the most important step. It makes sure your new name is legally recognized across all government records. Because UIDAI uses the Gazette as the ultimate legal document, it is essential for the Aadhaar Card Name Change procedure.
