@@ -1,0 +1,3 @@
+## How to Change Name in Your Aadhar Card? 
+
+Learn How to [**Aadhar Card Name Change**](https://sites.google.com/view/advocate-advice/how-to-change-your-name-in-your-aadhar-card-the-complete-process-using-gaz) with our step-by-step guide. We cover the entire process, including when and how to utilize the official Gazette notification for a legal name change, required documents, and online/offline application methods.
