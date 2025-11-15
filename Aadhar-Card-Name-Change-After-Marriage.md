@@ -1,0 +1,4 @@
+## Aadhar Card Name Change After Marriage: Complete Guide & Documents Required
+Learn the complete, step-by-step process for an [Aadhar Card Name Change After Marriage ](https://advocateadvice.in/name-change-in-aadhaar-card-after-marriage/). This essential guide covers everything you need to know, from the application method (online or offline) to the list of mandatory supporting documents. Understand the requirements, such as a marriage certificate, to successfully update your surname or full name on your Aadhar. We break down the process to ensure a hassle-free and swift update to your identity document, helping you navigate the official UIDAI procedures quickly and efficiently.
+
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/8802ed2a-54fa-47c1-957e-988a425d28fc" />
