@@ -1,0 +1,3 @@
+## Name Change After Marriage in India: Full Legal Procedure
+
+Navigating the legal formalities for [**name change after marriage**](https://advocateadvice.in/change-name-after-marriage/) in India involves a critical three-step process: Affidavit, Newspaper Advertisement, and the essential Gazette Notification. The Gazette of India publication serves as the most important legal proof for your new name, ensuring its official recognition across all government and private documents, including your Aadhaar, PAN card, and Passport. This notification validates the change and simplifies the subsequent process of updating records. It is the final and legally binding step that confirms your name change.
