@@ -1,0 +1,3 @@
+## How to Update Your Name on Your Aadhaar Card?
+
+Anyone can [change name on Aadhaar card](https://advocateadvice.in/how-to-change-name-on-aadhar-card/) only twice. However, if you want to make more than two changes or change your entire name, a gazette notification is required. The gazette notification is a legal document that serves as proof of your name change. This document is used to change your full name on your Aadhaar card or make more than two changes. To do this, get the name change approved in the Gazette before changing your name on your Aadhaar card.
