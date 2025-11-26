@@ -1,0 +1,3 @@
+## Your Complete Guide to the Name Change Process in India: Step-by-Step
+
+Learn [**How To Change Your Name In India**](https://x.com/shobha126431/status/1991117331976863759?s=20) with this comprehensive, easy-to-follow guide. We break down the entire name change process, including the three essential steps: creating and submitting a Name Change Affidavit, publishing an advertisement in local newspapers, and gazette notification by the Department of Publication. Discover the required documents, fee structure, and timelines to legally and successfully update your name on all official documents. Get started on your name change journey today! 
