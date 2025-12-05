@@ -1,0 +1,3 @@
+## Aadhar Card Name Change: Full Guide to Correction and Update Process
+
+Get the complete, step-by-step guide on the [Aadhar Card Name Change](https://gazettenamechange.wordpress.com/2025/11/21/update-name-on-aadhaar-card/)process. Learn how to successfully update or correct your name on your Aadhar Card, whether you prefer the online method via the official UIDAI portal or the offline procedure at an Aadhar Enrollment Center. This video covers required documents, fees, processing time, and crucial steps to ensure your request for an [Aadhar Card Name Change](https://gazettenamechange.wordpress.com/2025/11/21/update-name-on-aadhaar-card/) is approved quickly.
