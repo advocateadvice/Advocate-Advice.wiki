@@ -1,0 +1,3 @@
+## Official Gazette Notification for Name Change - Public Notice & Procedure
+
+Easily understand the essential [gazette notification for name change](https://advocateadvice.in/gazette-notification-for-name-change-in-aadhar-card/) process in India. Learn the complete procedure, required documentation, and how to successfully publish your name change announcement in the official Central or State Gazette to make your name change legally valid for all records and identity documents.
