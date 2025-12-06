@@ -1,0 +1,3 @@
+## Gazette Notification for Name Change: Your Complete Guide to Legal Approval
+
+Are you looking to officially change your name in government records? This guide provides all the essential information and steps for obtaining a [Gazette notification for name change](https://advocateadvice.in/gazette-notification-for-name-change/). We cover the mandatory legal procedure, required documentation (Affidavit, newspaper publication, deed poll), and the process for applying to the Department of Publication. Learn how to ensure your name change is legally recognized and published in the Official Gazette of India, making it valid for all future legal and identity documents like passports, Aadhar, and academic certificates.
