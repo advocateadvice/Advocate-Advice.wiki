@@ -1,0 +1,3 @@
+## Gazette notification for name change
+
+The[Gazette Notification for name change](https://sites.google.com/view/advocate-advice/home/name-change?authuser=0) is the official government document that legalizes a person's identity change, serving as the final step in the Name Change Process. It is a formal announcement published in the official government journal. This document, often referred to as the Gazette for Name Change, officially records the new identity, resulting in the Name Change in Gazette copy. This vital legal record confirms the Gazette Name Change and is universally required for updating all official documents like passports, Aadhaar, and bank accounts.
