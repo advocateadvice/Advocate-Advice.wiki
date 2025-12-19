@@ -1,0 +1,5 @@
+## How to Apply for Gazette Form for Name Change , Fees & Process
+
+To complete a legal name change via the official gazette, you must follow a structured three-step process. First, you need to prepare and submit a legal affidavit, which serves as a formal declaration stating your old name, your new name, and the specific reason for the change. Once the affidavit is notarized, the second step is to publish a newspaper advertisement in both a local and a national newspaper to provide public notice of your intent. Finally, you must complete the [**Gazette Form for Name Change**](https://advocateadvice.in/gazette-notification-for-name-change/) by visiting the official government portal. During this digital application, you will be required to upload the previously created affidavit along with your ID proofs and recent photographs. After the authorities process your application, you can simply download your official gazette certificate directly from the website for use in updating your other legal documents.
+
+<img width="736" height="920" alt="image" src="https://github.com/user-attachments/assets/2db0ce88-b006-4a5d-90e6-c9a74dd4e664" />
