@@ -1,0 +1,3 @@
+## How to Name Change in Service Record: Step-by-Step Procedure for Employees and Personnel
+
+Updating your official identity through a [**name change in service record**](https://sites.google.com/view/advocate-advice/gazette-name-change_1/name-change-in-service-record) is a critical administrative process for any employee. To initiate this, you must first publish a gazette notification for name change, which serves as the primary legal backbone for your request. Following this, draft a formal application for [name change in service record](https://sites.google.com/view/advocate-advice/gazette-name-change_1/name-change-in-service-record) addressed to your department head or HR manager.
