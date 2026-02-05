@@ -1,0 +1,3 @@
+## Aadhaar Card Name Change Process: Update Aadhaar Card Name via Gazette
+
+Need to update Aadhaar card name? Follow our guide on the [aadhar card name change process](https://advocateadvice7.livejournal.com/5163.html), including how to obtain a gazette notification for name change in aadhar card. Ensure a smooth name change in aadhar card by following the legal steps required for a valid identity update.
