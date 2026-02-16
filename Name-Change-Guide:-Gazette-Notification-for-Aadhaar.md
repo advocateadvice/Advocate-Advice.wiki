@@ -1,0 +1,3 @@
+## Name Change Guide: Gazette Notification for Aadhaar
+
+Learn the essential steps for a [**Gazette notification for name change in Aadhaar card**](https://sites.google.com/view/advocate-advice/gazette-notification-for-name-change-in-aadhaar-card). This official process ensures your identity document reflects your legal name accurately. Follow the government procedure to publish your name change advertisement in the Official Gazette and update your Aadhaar card seamlessly.
