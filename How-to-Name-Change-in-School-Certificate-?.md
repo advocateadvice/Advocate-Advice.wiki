@@ -1,0 +1,1 @@
+Need a [Name Change in school Certificate](https://advocateadvice.in/name-change-in-school-records/)? Follow our guide on the Gazette for Name Change Process to ensure accuracy. Learn which School Certificate name change documents are required to Change Name in School Certificate via a Gazette Notification for School Certificate Name Change.
