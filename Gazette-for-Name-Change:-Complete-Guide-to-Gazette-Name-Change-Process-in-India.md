@@ -1,0 +1,3 @@
+## Gazette for Name Change: Complete Guide to Gazette Name Change Process in India 
+
+Changing your name is a legal decision that can affect your identity across government records, educational certificates, financial documents, and personal records. Whether you are changing your surname after marriage, correcting a spelling mistake, adopting a new name, or updating your identity after divorce or religion change, completing the [Gazette for Name Change process](https://gazettenamechange.wordpress.com/2026/07/09/gazette-for-name-change-complete-guide-to-gazette-name-change-process-in-india-2026/) helps establish legal proof of your new name.
