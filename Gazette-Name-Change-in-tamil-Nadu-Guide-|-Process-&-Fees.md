@@ -1,0 +1,1 @@
+Learn complete [Gazette Name Change Process in tamil nadu](https://advocateadvice.in/legal/gazette-name-change-in-tamil-nadu/). Required document, Bharatkosh fee, affidavit, newspaper Ads, timeline and Gazette notification process
