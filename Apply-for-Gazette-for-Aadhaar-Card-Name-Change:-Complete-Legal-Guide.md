@@ -1,0 +1,3 @@
+##Gazette for Aadhaar Card Name Change: Complete Legal Guide
+
+Having an error on a government identity document can cause major administrative delays. Changing your official identity involves both legal compliance and personal peace of mind. When standard UIDAI document updates are insufficient—such as after marriage, divorce, or a complete identity change—you must Apply for [Gazette for Aadhaar Card Name Change](https://sites.google.com/view/advocate-advice/apply-for-gazette-for-aadhaar-card-name-change-complete-legal-guide?read_current=1) to ensure your official records match seamlessly across all institutions.
