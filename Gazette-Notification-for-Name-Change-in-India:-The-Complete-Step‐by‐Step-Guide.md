@@ -1,0 +1,3 @@
+## Gazette Notification for Name Change in India: The Complete Step-by-Step Guide
+
+Looking for a comprehensive guide on the [gazette name change process in India](https://advocateadvice.in/)? This article covers everything you need to know, including the step-by-step procedure, required documentation, official fee structures, and expert tips to ensure a smooth transition. Learn how to correctly legally update your name for Aadhaar, PAN, and passports. Follow our guide to avoid common mistakes and navigate the government notification requirements effectively for adults, minors, and special cases.
