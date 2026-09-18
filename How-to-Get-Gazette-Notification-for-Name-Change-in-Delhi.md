@@ -1,0 +1,1 @@
+Do you want to change your name in Delhi? In this article, we've explained the entire process of [Gazette Notification for Name Change in Delhi](https://advocateadvice.in/gazette-name-change-in-delhi/) in simple language—including all the details from affidavit, newspaper advertisement, and final submission.
