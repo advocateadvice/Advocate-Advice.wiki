@@ -1,0 +1,2 @@
+Confused about UIDAI name update rules? Find out Is [Central Gazette Mandatory for Name Change in Aadhar Card](https://advocateadvice.in/how-to-name-change-in-aadhar-card/) and understand the exact difference between minor spelling corrections and a complete legal name change. Get your Central Gazette notification processed smoothly.
+<img width="1075" height="470" alt="Gazette for Name Change in Aadhar Card" src="https://github.com/user-attachments/assets/00e389d3-c8fd-403f-8344-5a7c5f43b985" />
