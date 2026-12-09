@@ -1,0 +1,1 @@
+Changing your legal name in India requires proper documentation and official publication. Follow our complete[ step by step process for gazette notification for name change](https://advocateadvice.in/name-change-gazette-india/) in india to understand affidavit drafting, newspaper publication, required documents, fees, and online submission rules without any hassle.
